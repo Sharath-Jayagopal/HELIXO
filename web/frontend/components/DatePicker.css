@@ -1,0 +1,10 @@
+.react-datepicker-popper {
+  z-index: 999 !important;
+}
+
+.react-datepicker-wrapper,
+input {
+  min-width: 100%;
+  height: 40px;
+  margin: 5px 0;
+}

@@ -1,0 +1,57 @@
+<div id="shopify-app-timer-{{ block.id }}" 
+     class="timer-container" 
+     data-product-id="{{ product.id }}">
+  <div class="timer-display">
+    <span id="timer-text">{{block.settings.heading}}</span>
+    <div id="countdown-clock" style="color: {{ block.settings.color }}; font-size: 24px;">
+     
+    </div>
+  </div>
+</div>
+
+<script src="{{ 'timer.js' | asset_url }}" defer></script>
+
+<style>
+  .timer-container {
+    max-width: 440px;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    text-align: center;
+    border: 1px solid #ddd;
+    display: none;
+  }
+
+  .timer-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  #timer-text {
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #333;
+  }
+
+  #countdown-clock {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: {{ block.settings.color }}; 
+  }
+</style>
+
+
+{% schema %}
+{
+  "name": "Countdown Timer",
+  "target": "section",
+  "settings": [
+    { "type": "color", "id": "color", "label": "Timer Color", "default": "#ff0000" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "SPECIAL OFFER ENDS IN" }
+  ]
+}
+{% endschema %}
+
