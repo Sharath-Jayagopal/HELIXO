@@ -19,7 +19,7 @@ The app is divided into three main layers:
 - GET - /api/public/timer - Fetches timer data for a specific productId and shop.
 - POST - /api/public/analytics
 
-2. 2. Admin API (Merchant Dashboard)
+2. Admin API (Merchant Dashboard)
 
 - POST /api/timers Creates a new timer (title, dates, product GIDs).
 
